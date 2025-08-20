@@ -63,3 +63,5 @@ If you would like to propose a change that is not covered in an open issue, plea
 
 ## Need Help with Anything Here?
 Please let us know if you require any help doing any of the steps in this guide in our [Discord's contribution-suggestions channel](https://discordapp.com/channels/505093832157691914/540903304046182425).
+
+Ayxsh-S contributed
